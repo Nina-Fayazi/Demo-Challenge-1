@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title><%= article.title %></title></head>
+<body>
+    <a href="/">Back</a>
+    <h2><%= article.title %></h2>
+    <p><%= article.article %></p>
+    <br>
+    <a href="/edit/article/<%= article._id %>">Edit article</a> | 
+    <a href="/delete/article/<%= article._id %>" onclick="return confirm('Are you sure?')">Delete article</a>
+</body>
+</html>

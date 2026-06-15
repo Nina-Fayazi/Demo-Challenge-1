@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>New Article</title></head>
+<body>
+    <a href="/">Back</a>
+    <h2>New Article</h2>
+    <% if(error) { %> <p style="color:red;"><%= error %></p> <% } %>
+    <form action="/new/article" method="POST">
+        <label>Title :</label><br>
+        <input type="text" name="title" style="width:80%;" value="<%= data.title || '' %>"><br><br>
+        <label>Article :</label><br>
+        <textarea name="article" rows="6" style="width:80%;"><%= data.article || '' %></textarea><br><br>
+        <button type="submit">Add article</button>
+    </form>
+</body>
+</html>

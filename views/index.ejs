@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>The New York Times</title></head>
+<body>
+    <h1>The New York Times</h1>
+    <a href="/new/article">Add new article</a>
+    <hr>
+    <% articles.forEach(art => { %>
+        <div>
+            <h3><a href="/article/<%= art._id %>"><%= art.title %></a></h3>
+            <p><%= art.article.substring(0, 100) %>...</p>
+        </div>
+        <hr>
+    <% }) %>
+</body>
+</html>

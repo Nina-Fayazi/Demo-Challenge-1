@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Edit Article</title></head>
+<body>
+    <a href="/article/<%= article._id %>">Back</a>
+    <h2>Edit Article</h2>
+    <% if(error) { %> <p style="color:red;"><%= error %></p> <% } %>
+    <form action="/edit/article/<%= article._id %>" method="POST">
+        <label>Title :</label><br>
+        <input type="text" name="title" style="width:80%;" value="<%= article.title %>"><br><br>
+        <label>Article :</label><br>
+        <textarea name="article" rows="6" style="width:80%;"><%= article.article %></textarea><br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
